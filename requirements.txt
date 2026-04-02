@@ -1,0 +1,9 @@
+requests
+pandas
+textblob
+vaderSentiment
+plotly
+wordcloud
+streamlit
+python-dotenv
+matplotlib
